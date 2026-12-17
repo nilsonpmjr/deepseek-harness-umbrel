@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.7
 
 ARG NODE_IMAGE=node:24-bookworm-slim
-ARG DSH_VERSION=0.3.0-rc.2
+ARG DSH_VERSION=0.3.0-rc.3
 
 FROM ${NODE_IMAGE} AS builder
 
