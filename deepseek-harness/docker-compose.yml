@@ -7,7 +7,7 @@ services:
       APP_PORT: 3080
 
   web:
-    image: ghcr.io/nilsonpmjr/deepseek-harness-umbrel:0.3.0-rc.3@sha256:32ad389dfba0f907f4b1b1c350e58e5e5143a60d35ac81408b9e7b245f05e766
+    image: ghcr.io/nilsonpmjr/deepseek-harness-umbrel:0.3.0-rc.4@sha256:fa584a2f55035f6cc6f56652eca9bd41e72ebc4eb25de74ad6c355fac2075ba1
     restart: on-failure
     stop_grace_period: 30s
     user: "1000:1000"
